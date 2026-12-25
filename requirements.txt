@@ -1,1 +1,1 @@
-fastapi[standard]==0.168.3
+fastapi[standard]==0.168.4
